@@ -25,6 +25,15 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "05ff3a9c-f16a-4db9-8cfc-3e34e6d1cf1b"
+      }
     }
   }
 }
