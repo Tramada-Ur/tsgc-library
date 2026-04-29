@@ -3,11 +3,11 @@ import { Stack } from 'expo-router';
 import { initDatabase } from '../lib/db/database';
 import { ensureImageDir } from '../lib/imageStorage';
 
+initDatabase();
+ensureImageDir();
+
 export default function RootLayout() {
-    useEffect(() => {
-        initDatabase();
-        ensureImageDir();
-    }, []);
+
 
     return (
         <Stack>
